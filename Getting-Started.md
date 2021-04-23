@@ -38,9 +38,9 @@ Use `import { ComponentName } from “uicomponents”` inside the parent compone
 
 ## Example Usage:
 
+`
 <template>
 <NewsArticle articleTitle = "Title"></NewsArticle>
-
 </template>
 
 <script>
@@ -54,3 +54,4 @@ data(){
 components:{ NewsArticle}
 }
 </script>
+`
